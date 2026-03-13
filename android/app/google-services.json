@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "814992573205",
+    "firebase_url": "https://hvac-23a3d-default-rtdb.firebaseio.com",
+    "project_id": "hvac-23a3d",
+    "storage_bucket": "hvac-23a3d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814992573205:android:334eb212df43fa32b39f1c",
+        "android_client_info": {
+          "package_name": "com.energydashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhoYlP6tr_KlysCXwILvvjGZ7jLB3GeQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
